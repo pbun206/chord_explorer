@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Available Tensions Chart</title>
+<style>
+  body { background: #fff; color: #222; font-family: 'Helvetica Neue', Arial, sans-serif; padding: 32px; }
+  h2 { color: #444; font-size: 18px; margin-bottom: 16px; font-weight: 400; letter-spacing: 0.05em; }
+  h3 { color: #555; font-size: 13px; font-weight: 600; margin: 32px 0 8px; text-transform: uppercase; letter-spacing: 0.08em; }
+  table { border-collapse: collapse; margin-bottom: 8px; }
+  th, td { width: 52px; height: 40px; text-align: center; vertical-align: middle; font-size: 13px; font-weight: 600; border: 1px solid #d1d5db; }
+  th { color: #555; font-size: 12px; font-weight: 600; background: #f3f4f6; padding: 8px 4px; }
+  th.quality-header { width: 130px; text-align: right; padding-right: 12px; color: #888; background: #fff; border: none; }
+  td.quality-label { width: 130px; text-align: right; padding-right: 12px; color: #222; font-size: 13px; font-weight: 500; background: #fff; border: none; }
+  td.chord   { background: #2563eb; color: #fff; }
+  td.tension { background: #16a34a; color: #fff; }
+  td.avoid   { background: #dc2626; color: #fff; }
+  tr.red-label td.quality-label { color: #dc2626; }
+  .semitone { font-size: 10px; color: #9ca3af; display: block; font-weight: 400; }
+</style>
+</head>
+<body>
+
+<h2>Available tensions by chord quality</h2>
+<p style="color:#666;font-size:12px;margin-bottom:24px;">
+  <span style="display:inline-block;width:14px;height:14px;background:#2563eb;vertical-align:middle;margin-right:4px;border-radius:2px"></span> chord tone &nbsp;
+  <span style="display:inline-block;width:14px;height:14px;background:#16a34a;vertical-align:middle;margin-right:4px;border-radius:2px"></span> available tension &nbsp;
+  <span style="display:inline-block;width:14px;height:14px;background:#dc2626;vertical-align:middle;margin-right:4px;border-radius:2px"></span> avoid
+</p>
+
+<h3>Non-dominant 7ths</h3>
+<table>
+<thead><tr>
+  <th class="quality-header"></th>
+  <th>R<span class="semitone">0</span></th>
+  <th>b9<span class="semitone">1</span></th>
+  <th>9<span class="semitone">2</span></th>
+  <th>#9<span class="semitone">3</span></th>
+  <th>3<span class="semitone">4</span></th>
+  <th>11<span class="semitone">5</span></th>
+  <th>#11<span class="semitone">6</span></th>
+  <th>5<span class="semitone">7</span></th>
+  <th>b13<span class="semitone">8</span></th>
+  <th>13<span class="semitone">9</span></th>
+  <th>b7<span class="semitone">10</span></th>
+  <th>7<span class="semitone">11</span></th>
+</tr></thead>
+<tbody>
+
+<!-- Maj7: root 3 5 7 | avail 9 #11 13 -->
+<tr>
+  <td class="quality-label">Maj7</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="avoid">#9</td>
+  <td class="chord">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="avoid">b13</td>
+  <td class="tension">13</td>
+  <td class="avoid">b7</td>
+  <td class="chord">7</td>
+</tr>
+
+<!-- AugMaj7: root 3 #5 7 | avail 9 #11 13 -->
+<tr>
+  <td class="quality-label">AugMaj7</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="avoid">#9</td>
+  <td class="chord">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="avoid">5</td>
+  <td class="chord">#5</td>
+  <td class="tension">13</td>
+  <td class="avoid">b7</td>
+  <td class="chord">7</td>
+</tr>
+
+<!-- Maj7Sus2: root sus2 5 7 | avail #11 13 -->
+<tr>
+  <td class="quality-label">Maj7Sus2</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="chord">sus2</td>
+  <td class="avoid">#9</td>
+  <td class="avoid">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="avoid">b13</td>
+  <td class="tension">13</td>
+  <td class="avoid">b7</td>
+  <td class="chord">7</td>
+</tr>
+
+<!-- 7Sus2 (formerly Dom7Sus2): root sus2 5 b7 | avail 11 13 -->
+<tr>
+  <td class="quality-label">7Sus2</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="chord">sus2</td>
+  <td class="avoid">#9</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="avoid">#11</td>
+  <td class="chord">5</td>
+  <td class="avoid">b13</td>
+  <td class="tension">13</td>
+  <td class="chord">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Min7: root b3 5 b7 | avail 9 11 13 -->
+<tr>
+  <td class="quality-label">Min7</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="chord">b3</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="avoid">#11</td>
+  <td class="chord">5</td>
+  <td class="avoid">b13</td>
+  <td class="tension">13</td>
+  <td class="chord">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- MinMaj7: root b3 5 7 | avail 9 11 13 -->
+<tr>
+  <td class="quality-label">MinMaj7</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="chord">b3</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="avoid">#11</td>
+  <td class="chord">5</td>
+  <td class="avoid">b13</td>
+  <td class="tension">13</td>
+  <td class="avoid">b7</td>
+  <td class="chord">7</td>
+</tr>
+
+<!-- HalfDim7: root b3 b5 b7 | avail 9 11 b13 -->
+<tr>
+  <td class="quality-label">HalfDim7 (ø7)</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="chord">b3</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="chord">b5</td>
+  <td class="avoid">5</td>
+  <td class="tension">b13</td>
+  <td class="avoid">13</td>
+  <td class="chord">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Dim7: root b3 b5 bb7 | avail 9 11 b13 7 -->
+<tr>
+  <td class="quality-label">Dim7</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="chord">b3</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="chord">b5</td>
+  <td class="avoid">5</td>
+  <td class="tension">b13</td>
+  <td class="chord">bb7</td>
+  <td class="avoid">b7</td>
+  <td class="tension">7</td>
+</tr>
+
+<!-- DimMaj7: root b3 b5 7 | avail 9 11 b13 -->
+<tr>
+  <td class="quality-label">DimMaj7</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="chord">b3</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="chord">b5</td>
+  <td class="avoid">5</td>
+  <td class="tension">b13</td>
+  <td class="avoid">13</td>
+  <td class="avoid">b7</td>
+  <td class="chord">7</td>
+</tr>
+
+</tbody>
+</table>
+
+<h3>Dominant 7ths</h3>
+<table>
+<thead><tr>
+  <th class="quality-header"></th>
+  <th>R<span class="semitone">0</span></th>
+  <th>b9<span class="semitone">1</span></th>
+  <th>9<span class="semitone">2</span></th>
+  <th>#9<span class="semitone">3</span></th>
+  <th>3<span class="semitone">4</span></th>
+  <th>11<span class="semitone">5</span></th>
+  <th>#11<span class="semitone">6</span></th>
+  <th>5<span class="semitone">7</span></th>
+  <th>b13<span class="semitone">8</span></th>
+  <th>13<span class="semitone">9</span></th>
+  <th>b7<span class="semitone">10</span></th>
+  <th>7<span class="semitone">11</span></th>
+</tr></thead>
+<tbody>
+
+<!-- Dom7: root 3 5 b7 | avail b9 9 #9 #11 b13 13 -->
+<tr>
+  <td class="quality-label">Dom7</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="chord">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="tension">b13</td>
+  <td class="tension">13</td>
+  <td class="chord">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- AugDom7: root 3 #5 b7 | avail b9 9 #9 #11 13 -->
+<tr>
+  <td class="quality-label">AugDom7</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="chord">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="avoid">5</td>
+  <td class="chord">#5</td>
+  <td class="tension">13</td>
+  <td class="chord">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Maj7Sus4: root sus4 5 7 | avail everything except b7 -->
+<tr>
+  <td class="quality-label">Maj7Sus4</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="tension">3</td>
+  <td class="chord">sus4</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="tension">b13</td>
+  <td class="tension">13</td>
+  <td class="avoid">b7</td>
+  <td class="chord">7</td>
+</tr>
+
+<!-- Dom7Sus4: root sus4 5 b7 | avail b9 9 #9 3 b13 13 -->
+<tr>
+  <td class="quality-label">Dom7Sus4</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="tension">3</td>
+  <td class="chord">sus4</td>
+  <td class="avoid">#11</td>
+  <td class="chord">5</td>
+  <td class="tension">b13</td>
+  <td class="tension">13</td>
+  <td class="chord">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+</tbody>
+</table>
+
+<h3>Triads</h3>
+<table>
+<thead><tr>
+  <th class="quality-header"></th>
+  <th>R<span class="semitone">0</span></th>
+  <th>b9<span class="semitone">1</span></th>
+  <th>9<span class="semitone">2</span></th>
+  <th>#9<span class="semitone">3</span></th>
+  <th>3<span class="semitone">4</span></th>
+  <th>11<span class="semitone">5</span></th>
+  <th>#11<span class="semitone">6</span></th>
+  <th>5<span class="semitone">7</span></th>
+  <th>b13<span class="semitone">8</span></th>
+  <th>6<span class="semitone">9</span></th>
+  <th>b7<span class="semitone">10</span></th>
+  <th>7<span class="semitone">11</span></th>
+</tr></thead>
+<tbody>
+
+<!-- Major: from Maj7+Dom7 greens → b9 9 #9 #11 b13 6 -->
+<tr class="red-label">
+  <td class="quality-label">Major</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="chord">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="tension">b13</td>
+  <td class="tension">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Minor: from Min7+MinMaj7 greens → 9 11 6 -->
+<tr class="red-label">
+  <td class="quality-label">Minor</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="chord">b3</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="avoid">#11</td>
+  <td class="chord">5</td>
+  <td class="avoid">b13</td>
+  <td class="tension">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Augmented: from AugMaj7+AugDom7 greens → b9 9 #9 #11 6 -->
+<tr class="red-label">
+  <td class="quality-label">Augmented</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="chord">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="avoid">5</td>
+  <td class="chord">#5</td>
+  <td class="tension">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Sus2: from Maj7Sus2+7Sus2 greens → 11 #11 6 -->
+<tr class="red-label">
+  <td class="quality-label">Sus2</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="chord">sus2</td>
+  <td class="avoid">#9</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="avoid">b13</td>
+  <td class="tension">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Sus4: from Maj7Sus4+Dom7Sus4 greens → b9 9 #9 3 #11 b13 6 -->
+<tr class="red-label">
+  <td class="quality-label">Sus4</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="tension">3</td>
+  <td class="chord">sus4</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="tension">b13</td>
+  <td class="tension">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Diminished: from HalfDim7+Dim7+DimMaj7 greens (excl 7 since blue in DimMaj7) → 9 11 b13 -->
+<tr class="red-label">
+  <td class="quality-label">Diminished</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="chord">b3</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="chord">b5</td>
+  <td class="avoid">5</td>
+  <td class="tension">b13</td>
+  <td class="avoid">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+</tbody>
+</table>
+
+<h3>Power / Interval</h3>
+<table>
+<thead><tr>
+  <th class="quality-header"></th>
+  <th>R<span class="semitone">0</span></th>
+  <th>b9<span class="semitone">1</span></th>
+  <th>9<span class="semitone">2</span></th>
+  <th>#9<span class="semitone">3</span></th>
+  <th>3<span class="semitone">4</span></th>
+  <th>11<span class="semitone">5</span></th>
+  <th>#11<span class="semitone">6</span></th>
+  <th>5<span class="semitone">7</span></th>
+  <th>b13<span class="semitone">8</span></th>
+  <th>6<span class="semitone">9</span></th>
+  <th>b7<span class="semitone">10</span></th>
+  <th>7<span class="semitone">11</span></th>
+</tr></thead>
+<tbody>
+
+<!-- Power (5th): from Maj7+Dom7 greens → b9 9 #9 #11 b13 6 -->
+<tr class="red-label">
+  <td class="quality-label">Power (5th)</td>
+  <td class="chord">R</td>
+  <td class="tension">b9</td>
+  <td class="tension">9</td>
+  <td class="tension">#9</td>
+  <td class="avoid">3</td>
+  <td class="avoid">11</td>
+  <td class="tension">#11</td>
+  <td class="chord">5</td>
+  <td class="tension">b13</td>
+  <td class="tension">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+<!-- Tritone (b5): from HalfDim7+Dim7+DimMaj7 greens (excl 7) → 9 11 b13 -->
+<tr class="red-label">
+  <td class="quality-label">Tritone (b5)</td>
+  <td class="chord">R</td>
+  <td class="avoid">b9</td>
+  <td class="tension">9</td>
+  <td class="avoid">#9</td>
+  <td class="avoid">3</td>
+  <td class="tension">11</td>
+  <td class="chord">b5</td>
+  <td class="avoid">5</td>
+  <td class="tension">b13</td>
+  <td class="avoid">6</td>
+  <td class="avoid">b7</td>
+  <td class="avoid">7</td>
+</tr>
+
+</tbody>
+</table>
+
+</body>
+</html>
